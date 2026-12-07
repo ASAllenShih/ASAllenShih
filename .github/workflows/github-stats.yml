@@ -34,16 +34,6 @@ jobs:
           theme: light
           layout: compact
           output: assets/github-stats-compact-light.svg
-      - uses: Sagargupta16/github-stats-card-action@v1
-        with:
-          theme: dark
-          layout: phone
-          output: assets/github-stats-phone.svg
-      - uses: Sagargupta16/github-stats-card-action@v1
-        with:
-          theme: light
-          layout: phone
-          output: assets/github-stats-phone-light.svg
 
       - name: Commit the card if it changed
         run: |
